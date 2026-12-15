@@ -1,3 +1,4 @@
+
 # ESP32 Transmit-Only APRS GPS Beacon
 
 A standalone, transmit-only VHF APRS (Automatic Packet Reporting System) GPS beacon built on an **ESP32**, a **u-blox GPS receiver**, a **2N2222/2N3904 NPN transistor PTT switch**, and a **1200 baud Bell 202 AFSK** audio output using the ESP32's internal DAC (`GPIO 25`).
@@ -148,6 +149,7 @@ ESP32-S3 and C3 boards are cheap and common today — **double-check which chip 
                                                                  wiper ──► Radio mic/data input
                                                                  bottom ──► GND
 ```
+<img width="843" height="597" alt="Screenshot 2026-12-15 093348" src="https://github.com/user-attachments/assets/9a570f2b-7c7f-48e3-8c45-175d5ad0dafe" />
 
 ### Interface Connections
 
