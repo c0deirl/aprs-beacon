@@ -143,7 +143,7 @@ char lastPacketStr[160] = "None yet"; // Human-readable copy of the last transmi
 // saved to flash falls back to a known-good value.
 // Adjust these defaults to match your local APRS conventions.
 void setDefaultConfig() {
-  strlcpy(cfg.callsign, "N8MDG", sizeof(cfg.callsign));   // Default callsign — change to your own.
+  strlcpy(cfg.callsign, "NOCALL", sizeof(cfg.callsign));   // Default callsign — change to your own.
   cfg.ssid = 9;                                             // Default SSID (9 is common for mobile tracking).
   strlcpy(cfg.digi1, "WIDE1", sizeof(cfg.digi1));            // First digipeater path element.
   cfg.digi1Ssid = 1;
