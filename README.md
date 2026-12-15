@@ -149,7 +149,8 @@ ESP32-S3 and C3 boards are cheap and common today — **double-check which chip 
                                                                  wiper ──► Radio mic/data input
                                                                  bottom ──► GND
 ```
-<img width="843" height="597" alt="Screenshot 2026-12-15 093348" src="https://github.com/user-attachments/assets/9a570f2b-7c7f-48e3-8c45-175d5ad0dafe" />
+<img width="843" height="614" alt="Screenshot 2026-12-15 093747" src="https://github.com/user-attachments/assets/82e72986-ac68-4dfc-84d9-1dfac15203f5" />
+
 
 ### Interface Connections
 
