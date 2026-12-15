@@ -5,6 +5,10 @@ A standalone, transmit-only VHF APRS (Automatic Packet Reporting System) GPS bea
 
 Includes a built-in **Wi-Fi Access Point (AP) web interface** at `http://192.168.4.1` with persistent **NVS (`Preferences`)** storage for station parameters, timing, APRS symbols, and live vs. fixed GPS coordinates.
 
+This allows you to turn any VHF radio into an APRS location beacon, as long as you have access to the mic connector. In my example, I turned a kenwood TK-780 into an APRS Beacon for my vehicle. I typically only listen in my vehicle, and I did not want to spend a lot of money on a newer Yaesu or Icom vhf radio, just to broadcast my position on the APRS network in my area. This setup sits in a 3d printed enclosure beside the radio in the console, and with an external GPS antenna routed up onto the dash by the windshield so it has a good view of the sky. With the NEO-6 GPS module, it takes about 15-20 seconds to get a lock. Once it is locked, it starts transmitting my position every 30 seconds (configurable). So far, this has proved to be very reliable, and it all happens without me noticing. The radio is set to 144.390mhz, and with my particular radio, I can turn on scan, so if other radio traffic happens, i still hear it, and once the 30 seconds comes aroudn, it transmits on the selected channel (aprs ch), then resumes scanning after. 
+
+You can use this as a fixed location transmitter by selecting fixed location in the settings, but since it can not recieve, it would be somewhat pointless.
+
 > **⚠️ Legal note:** You must hold a licensed amateur radio operator's qualification to transmit on APRS frequencies, and you must transmit using your own licensed callsign. Building and experimenting with receive-only decoding is fine, but **do not transmit until you are licensed.**
 
 ---
